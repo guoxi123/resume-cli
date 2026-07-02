@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-cli"
+version = "1.0.0"
+description = "Resume parsing and AI matching CLI tool"
+requires-python = ">=3.8"
+dependencies = [
+    "click>=8.0",
+    "PyPDF2>=3.0",
+    "openai>=1.0",
+    "python-dotenv>=1.0",
+    "pytest>=7.0",
+    "loguru>=0.7.3",
+]
+
+[project.scripts]
+resume-cli = "resume_cli.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
